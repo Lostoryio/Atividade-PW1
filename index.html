@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSON</title>
+    <link rel="stylesheet" href="sheet.css">
+</head>
+
+<body>
+    <nav>
+        <a href="#Syntax">JSON Syntax</a>
+        <a href="#Values">JSON Values</a>
+        <a href="#Parse">JSON Parse</a>
+        <a href="#Stringify">JSON Stringify</a>
+    </nav>
+
+    <div class="container">
+        <header>
+            <h1>JSON's</h1>
+            <p>Clique nos botões para a explicação de cada JSON.</p>
+        </header>
+
+        <section id="Syntax">
+            <h2>1. JSON Syntax</h2>
+            <button id="BotaoSyntax">Explicar JSON Syntax</button>
+            <div id="TextSyntax" class="Explicacao">
+                Clique no botão.
+            </div>
+        </section>
+
+        <section id="Values">
+            <h2>2. JSON Values</h2>
+            <button id="BotaoValues">Explicar JSON Values</button>
+            <div id="TextValues" class="Explicacao">
+                Clique no botão.
+            </div>
+        </section>
+
+        <section id="Parse">
+            <h2>3. JSON Parse</h2>
+            <button id="BotaoParse">Explicar JSON Parse</button>
+            <div id="TextParse" class="Explicacao">
+                Clique no botão.
+            </div>
+        </section>
+
+        <section id="Stringify">
+            <h2>4. JSON Stringify</h2>
+            <button id="BotaoStringify">Explicar JSON Stringify</button>
+            <div id="TextStringify" class="Explicacao">
+                Clique no botão.
+            </div>
+        </section>
+    </div>
+
+    <script>
+
+        var btnSyntax = document.getElementById("BotaoSyntax");
+        var btnValues = document.getElementById("BotaoValues");
+        var btnParse = document.getElementById("BotaoParse");
+        var btnStringify = document.getElementById("BotaoStringify");
+        var textoSyntax = document.getElementById("TextSyntax");
+        var textoValues = document.getElementById("TextValues");
+        var textoParse = document.getElementById("TextParse");
+        var textoStringify = document.getElementById("TextStringify");
+
+        function ExplicarSyntax() {
+            textoSyntax.innerHTML = "<strong>O que é:</strong> É o conjunto de regras de escrita do JSON.<br>" +
+                                    "<strong>O que faz:</strong> Organiza os dados em pares de <code>\"chave\": valor</code>, separados por vírgulas. Os objetos ficam entre chaves <code>{ }</code> e as listas ficam entre colchetes <code>[ ]</code>. As chaves sempre precisam estar entre aspas duplas.";
+        }
+        function ExplicarValues() {
+            textoValues.innerHTML = "<strong>O que é:</strong> São os tipos de dados que podem ser guardados dentro de um JSON.<br>" +
+                                    "<strong>O que faz:</strong> Define o conteúdo de cada chave. Os valores aceitos são: texto (string entre aspas duplas), número (inteiro ou decimal), booleano (true ou false), outro objeto JSON, uma lista (array) ou nulo (null).";
+        }
+        function ExplicarParse() {
+            textoParse.innerHTML = "<strong>O que é:</strong> É um método nativo do JavaScript escrito como <code>JSON.parse()</code>.<br>" +
+                                   "<strong>O que faz:</strong> Pega um texto que está no formato JSON (por exemplo, vindo de um servidor) e transforma em um objeto real do JavaScript para que você consiga ler e usar as variáveis no código.";
+        }
+        function ExplicarStringify() {
+            textoStringify.innerHTML = "<strong>O que é:</strong> É um método nativo do JavaScript escrito como <code>JSON.stringify()</code>.<br>" +
+                                       "<strong>O que faz:</strong> Faz o caminho inverso do parse. Ele pega um objeto do JavaScript e transforma em uma string (texto) no formato JSON para que possa ser enviado pela internet ou salvo em arquivos.";
+        }
+
+        BotaoSyntax.onclick = ExplicarSyntax;
+        BotaoValues.onclick = ExplicarValues;
+        BotaoParse.onclick = ExplicarParse;
+        BotaoStringify.onclick = ExplicarStringify;
+    </script>
+
+</body>
+</html>
